@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Leaf Disease Detector</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Leaf Disease Detector 🌿</h1>
+    <form action="/upload" method="post" enctype="multipart/form-data">
+        <label>Select a leaf image:</label><br>
+        <input type="file" name="image" accept="image/*" required><br><br>
+        <button type="submit">Upload and Predict</button>
+    </form>
+</body>
+</html>
